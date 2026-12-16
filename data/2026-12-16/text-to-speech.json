@@ -8,7 +8,7 @@
     "model_count": 103,
     "source": "last_known_snapshot",
     "gated": true,
-    "fetched_at": "2026-12-16T01:04:45.342608+00:00",
+    "fetched_at": "2026-12-16T15:55:59.354848+00:00",
     "original_date": "2026-12-14",
     "note": "AA arena API now requires a logged-in user key; using last known public snapshot"
   },
